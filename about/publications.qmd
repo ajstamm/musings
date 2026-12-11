@@ -35,6 +35,18 @@ doi:10.1097/PHH.0000000000000596
 ## Software
 
 
+Panas, LJ, Stamm, Abigail, Kvale, Eric, Finch, Joshua, and Ansha, Chaltu. [Minnesota County Annual Health Statistics Dashboard](https://mdh-vital-stats-county.web.health.state.mn.us/) and [Minnesota State Annual Health Statistics Dashboard](https://mdh-vital-stats-state.web.health.state.mn.us/). 
+Minnesota Department of Health Center for Health Statistics. 
+I was the primary coder and accessibility tester for these dashboards, which were built in Shiny. They went live in 2026.
+
+[Minnesota Public Health Data Access Portal](https://mndata.web.health.state.mn.us/). 
+Minnesota Department of Health Tracking Program.
+I assisted with back-end data structure and wrote the data audit process and the initial code for the maps and charts. The revised data portal went live in 2026.
+
+[Tracking Data: Environmental Public Health Tracker](https://www.health.ny.gov/environmental/public_health_tracking/).
+New York State Department of Health Environmental Public Health Tracking.
+I developed a lot of the back end data structure and suppression rules for asthma, coronary obstructive pulmonary disease (COPD), and myocardial infarction (heart attacks). These dashboards went live in 2026.
+
 Stamm, Abigail (2026). 
 [*toysurveydata: Simulate survey data*](https://github.com/ajstamm/toysurveydata). 
 R package version 0.1.0. 
